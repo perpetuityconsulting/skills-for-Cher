@@ -1,0 +1,70 @@
+/* PACE Consulting document system. Shared by invoice.html and buildout-plan.html.
+   Change a value here, never inline, so every PACE document stays consistent. */
+@font-face{font-family:"Source Serif 4";font-weight:400;src:url(fonts/source-serif-4-latin-400-normal.woff)}
+@font-face{font-family:"Source Serif 4";font-weight:600;src:url(fonts/source-serif-4-latin-600-normal.woff)}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;src:url(fonts/ibm-plex-sans-latin-400-normal.woff)}
+@font-face{font-family:"IBM Plex Sans";font-weight:500;src:url(fonts/ibm-plex-sans-latin-500-normal.woff)}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;src:url(fonts/ibm-plex-sans-latin-600-normal.woff)}
+:root{
+  --ink:#15212b; --muted:#5b6873; --faint:#89929a;
+  --rule:#dfe5e8; --panel:#f1f5f4; --accent:#1d5a4c;
+  --serif:"Source Serif 4",Georgia,serif; --sans:"IBM Plex Sans",Arial,sans-serif;
+}
+@page{size:Letter;margin:.6in .6in .55in}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font:400 8.6pt/1.45 var(--sans);color:var(--ink)}
+.muted{color:var(--muted)} .faint{color:var(--faint)} .right{text-align:right}
+.accent{color:var(--accent)} b,.semi{font-weight:600} .med{font-weight:500}
+
+/* Masthead: sender left, document title right */
+.masthead{display:flex;justify-content:space-between;align-items:flex-start}
+.brand{font:600 15pt var(--serif)}
+.brand-sub{color:var(--muted);font-size:8pt;margin-top:4pt;line-height:1.5}
+.doc-title{font:400 20pt var(--serif);text-align:right}
+.doc-sub{color:var(--muted);font-size:8pt;text-align:right;margin-top:3pt}
+.rule-heavy{border:0;border-top:1.5pt solid var(--ink);margin:12pt 0}
+
+/* Meta row: three labelled columns */
+.meta{display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:16pt}
+.label{font:500 6.6pt var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6pt}
+
+/* Summary panel (amount due / the build) */
+.panel{background:var(--panel);padding:14pt 16pt;margin:14pt 0;display:grid;grid-template-columns:1fr 1.2fr;gap:20pt}
+.big{font:400 22pt/1.1 var(--serif);color:var(--accent);margin:4pt 0 6pt}
+.panel-note{font-size:8pt;color:var(--muted);max-width:30ch}
+.kv{display:flex;justify-content:space-between;padding:5pt 0;border-bottom:.5pt solid var(--rule)}
+.kv:last-child{border-bottom:0}
+
+/* Section header */
+.section{border-top:1.5pt solid var(--ink);padding-top:12pt;margin-top:16pt;display:grid;grid-template-columns:1fr auto;gap:2pt 12pt}
+.section .eyebrow{font:500 6.6pt var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.section h2{font:400 14pt var(--serif);margin:2pt 0 0}
+.section .total{font:400 14pt var(--serif);color:var(--accent);text-align:right}
+.section .total-sub{font-size:8pt;color:var(--muted);text-align:right}
+.section .intro{grid-column:1/-1;color:var(--muted);font-size:8.4pt;max-width:62ch;margin:4pt 0 0}
+
+/* Line items */
+.cols{display:flex;justify-content:space-between;font:500 6.6pt var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-bottom:1.2pt solid var(--ink);padding:14pt 0 5pt}
+.group{display:flex;justify-content:space-between;font:600 7pt var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);padding:9pt 0 4pt;border-bottom:.5pt solid var(--rule)}
+.group .faint{font-weight:400;letter-spacing:.04em}
+.item{padding:6pt 0 7pt;border-bottom:.5pt solid var(--rule);break-inside:avoid}
+.item-head{display:flex;justify-content:space-between;gap:16pt}
+.item-title{font-weight:600}
+.item-amt{font-weight:500;white-space:nowrap}
+.item p{margin:2pt 0 0;color:var(--muted);font-size:7.6pt;line-height:1.4}
+.item.numbered{display:grid;grid-template-columns:22pt 1fr}
+.item.numbered .no{color:var(--faint);font-size:7.6pt;padding-top:1pt}
+
+/* Totals / payment-option table */
+.totals{width:62%;margin:12pt 0 0 auto;border-collapse:collapse}
+.totals th{font:500 6.6pt var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:right;padding:4pt 0;border-bottom:.5pt solid var(--rule)}
+.totals td{text-align:right;padding:4pt 0}
+.totals td:first-child,.totals th:first-child{text-align:left}
+.totals tr.final td{border-top:1.5pt solid var(--ink);font-weight:600;color:var(--accent);padding-top:6pt}
+
+/* Footer columns */
+.foot{display:grid;grid-template-columns:repeat(3,1fr);gap:16pt;border-top:1.5pt solid var(--ink);margin-top:14pt;padding-top:10pt;font-size:7.8pt;break-inside:avoid}
+.foot p{margin:0 0 5pt}
+.colophon{display:flex;justify-content:space-between;border-top:.5pt solid var(--rule);margin-top:12pt;padding-top:7pt;font-size:7.6pt;color:var(--muted)}
+.pagebreak{break-before:page}

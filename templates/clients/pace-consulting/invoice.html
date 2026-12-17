@@ -1,0 +1,51 @@
+<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><title>Invoice {{INVOICE_NO}} · PACE Consulting</title><link rel="stylesheet" href="styles.css"></head><body>
+<!-- Replace every {{PLACEHOLDER}}. Repeat .group / .item blocks as needed. Amounts: $0,000.00 format. -->
+<div class="masthead">
+  <div><div class="brand">SentraVoice</div><div class="brand-sub">sentravoice.ai · sentravoice@gmail.com<br>HST Reg. No. 784464174RT0001</div></div>
+  <div><div class="doc-title">Invoice</div><div class="doc-sub">{{INVOICE_NO}} · {{PROJECT_NAME}}</div></div>
+</div>
+<hr class="rule-heavy">
+<div class="meta">
+  <div><div class="label">Invoice no.</div>{{INVOICE_NO}}</div>
+  <div><div class="label">Invoice date</div>{{MONTH D, YYYY}}</div>
+  <div><div class="label">Bill to</div><b class="med">PACE Consulting Benefits &amp; Pensions Ltd.</b><br><span class="muted">Toronto, Ontario</span></div>
+</div>
+<div class="panel">
+  <div><div class="label">{{Buildout}} due (CAD)</div><div class="big">${{TOTAL_WITH_HST}}</div><div class="panel-note">Subtotal ${{SUBTOTAL}} plus ${{HST}} Ontario HST (13%). {{One-line note on what happens after, e.g. platform billed yearly from launch.}}</div></div>
+  <div>
+    <div class="kv"><span>Section 1: {{Buildout}}<br><span class="muted">One time</span></span><span>${{SECTION_1}}</span></div>
+    <div class="kv"><span>Section 2: {{Annual platform}}<br><span class="muted">{{Per year. Paid all at once, twice a year or quarterly.}}</span></span><span>${{SECTION_2}}/yr</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div><div class="eyebrow">Section 1</div><h2>{{Buildout}}</h2></div>
+  <div><div class="total">${{SECTION_1}}</div><div class="total-sub">before HST</div></div>
+  <p class="intro">{{Two sentences: how many deliverables, how they work as one system.}}</p>
+</div>
+<div class="cols"><span>Item and scope</span><span>Amount</span></div>
+<div class="group"><span>{{GROUP NAME}}</span><span>${{GROUP_TOTAL}}</span></div>
+<div class="item"><div class="item-head"><span class="item-title">{{Deliverable name}}</span><span class="item-amt">${{AMOUNT}}</span></div><p>{{One to three plain sentences describing what PACE gets.}}</p></div>
+
+<div class="section pagebreak">
+  <div><div class="eyebrow">Section 2</div><h2>{{Annual platform}}</h2></div>
+  <div><div class="total">${{SECTION_2}}/yr</div><div class="total-sub">per year, before HST</div></div>
+  <p class="intro">{{Pricing explanation.}}</p>
+</div>
+<div class="cols"><span>Item and scope</span><span>Per year</span></div>
+<div class="item"><div class="item-head"><span class="item-title">{{Platform}}</span><span class="item-amt">${{AMOUNT}}<br><span class="muted">per year</span></span></div><p>{{What is covered.}}</p></div>
+<div class="item"><div class="item-head"><span class="item-title">Support &amp; updates</span><span class="item-amt">Included</span></div><p>{{What is covered.}}</p></div>
+
+<table class="totals">
+  <tr><th></th><th>All at once</th><th>Twice a year</th><th>Quarterly</th></tr>
+  <tr><td>Each payment before tax</td><td>${{A}}</td><td>${{B}}</td><td>${{C}}</td></tr>
+  <tr><td class="muted">HST, Ontario (13%)</td><td class="muted">${{A_HST}}</td><td class="muted">${{B_HST}}</td><td class="muted">${{C_HST}}</td></tr>
+  <tr class="final"><td>Each payment with HST (CAD)</td><td>${{A_TOT}}</td><td>${{B_TOT}}</td><td>${{C_TOT}}</td></tr>
+</table>
+<div class="foot">
+  <div><div class="label">Payment terms</div><p>If paying by Interac eTransfer, send to <b>sentravoice@gmail.com</b>, referencing {{INVOICE_NO}}. Otherwise, payable by EFT, cheque or bank draft.</p><p>{{Milestone split, e.g. 50% when the build begins and 50% at launch.}}</p></div>
+  <div><div class="label">Annual platform</div><p>{{Billing start and payment options.}}</p></div>
+  <div><div class="label">Taxes</div><p>All amounts are in Canadian dollars. Ontario HST of 13% is applied to each subtotal.</p></div>
+</div>
+<div class="colophon"><span>SentraVoice, Toronto, Ontario</span><span>sentravoice@gmail.com</span></div>
+</body></html>
