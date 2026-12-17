@@ -1,0 +1,28 @@
+{
+  "client": "Example Client Inc.",
+  "invoice_no": "INV 000001",
+  "hst_rate": 0.13,
+  "buildout": {
+    "stated_total_before_tax": 10000.00,
+    "groups": [
+      {"name": "FOUNDATION", "stated_total": 4000.00, "items": [
+        {"name": "Rules and templates", "amount": 1500.00},
+        {"name": "System connection", "amount": 2500.00}]},
+      {"name": "DELIVERY AND VERIFICATION", "stated_total": 6000.00, "items": [
+        {"name": "Quality checks", "amount": 3000.00},
+        {"name": "Hosting and access", "amount": 2000.00},
+        {"name": "Rollout and documentation", "amount": 1000.00}]}
+    ],
+    "stated_deliverable_count": 5,
+    "stated_hst": 1300.00,
+    "stated_total_with_hst": 11300.00,
+    "milestones": [0.5, 0.5],
+    "stated_milestone_amounts": [5650.00, 5650.00]
+  },
+  "annual": {
+    "stated_amount": 24000.00,
+    "options": {"all_at_once": 1, "twice_a_year": 2, "quarterly": 4},
+    "stated_payments_before_tax": {"all_at_once": 24000.00, "twice_a_year": 12000.00, "quarterly": 6000.00},
+    "stated_hst": {"all_at_once": 3120.00, "twice_a_year": 1560.00, "quarterly": 780.00}
+  }
+}
