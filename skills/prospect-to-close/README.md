@@ -20,6 +20,42 @@ The skill runs in five stages. Each stage has an exit test: do not move on until
 - How they came to us (referral, inbound, cold)
 - Anything already said by them
 
+## Questions to ask Andrew before building the strategy
+Ask these first, only the ones not already answered. Group answers into the prospect brief.
+
+**The prospect**
+1. Who is the prospect (company, website) and who is the main contact?
+2. How did they come to us: referral, inbound, event or cold? If referral, who referred them and what was said?
+3. What do we already know about them: size, revenue, locations, staff?
+4. Have we spoken to them before? What did they say, in their words?
+
+**People and decision**
+5. Who makes the final decision, and who else must agree (owners, IT, compliance, finance)?
+6. Who is likely to champion us internally, and who might block us?
+7. What matters to each person personally (looking good to owners, saving time, reducing risk)?
+
+**Their problem**
+8. What problem do we believe they have, and how confident are we?
+9. Have they said what it costs them, or can we estimate it (lost revenue, hours, missed calls)?
+10. Why might they act now? Any deadline, season, growth push or event?
+11. What have they tried before, and why didn't it work?
+
+**Their setup**
+12. What systems do they use (CRM, phone, email, calendar)?
+13. Any constraints we know of: compliance rules, data residency, security reviews, union or staff concerns?
+
+**Budget and buying**
+14. Do we have any budget signal: current spend on this problem, a figure they mentioned, a past vendor price?
+15. How do they usually buy: one decision maker, committee, RFP, trial first?
+16. Who else are they likely talking to (competitors, an in-house option, doing nothing)?
+
+**Our side**
+17. What do we want to sell them first, and what could follow later?
+18. Which case study or result is closest to their situation?
+19. What is our target price range and the lowest we would accept?
+20. Is there anything we will not do or promise for this client?
+21. What is the goal of the next interaction, and when is it?
+
 ## Stage 1: Research (before contact)
 Produce a one-page **prospect brief**:
 - **Business:** what they sell, to whom, size (revenue, staff, locations). Our enterprise target is $15M+ annual revenue.
