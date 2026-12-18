@@ -28,6 +28,7 @@ Ask these first, only the ones not already answered. Group answers into the pros
 2. How did they come to us: referral, inbound, event or cold? If referral, who referred them and what was said?
 3. What do we already know about them: size, revenue, locations, staff?
 4. Have we spoken to them before? What did they say, in their words?
+4b. What are the LinkedIn profile URLs of the main contact and decision makers?
 
 **People and decision**
 5. Who makes the final decision, and who else must agree (owners, IT, compliance, finance)?
@@ -62,6 +63,14 @@ Produce a one-page **prospect brief**:
 - **Industry economics:** how money is made in their industry, key metrics, typical margins, and the formula behind them. Check local trade associations and industry reports.
 - **Likely pain:** where revenue leaks or hours are wasted (missed calls, slow follow-up, manual admin, reporting).
 - **People:** decision maker, champion, likely blockers (IT, compliance, finance).
+- **Contact research (public, professional only):** for each decision maker and champion, review their public LinkedIn profile and the company's public social accounts (LinkedIn page, X, Instagram, YouTube), plus interviews, podcasts, articles and talks. Capture:
+  - role, time in role, career path and past employers
+  - what they post or comment on: priorities, problems, wins, opinions
+  - shared connections, groups, schools or events (routes to a warm intro)
+  - recent company news: hiring, launches, new locations, awards
+  - their language: terms they use that we should mirror
+
+  Rules: view profiles manually or with tools the platform permits; do not run automated scrapers on LinkedIn (its terms forbid it and can get accounts banned). Keep to work-related information. Skip personal accounts, family, health, politics, religion and anything they did not publish professionally. Don't mention their personal posts in outreach; refer only to professional content they'd expect a business contact to have seen.
 - **Systems:** CRM and tools they use (from job posts, site, integrations pages).
 - **Trigger:** why now (growth, hiring, new location, season, competitor move).
 - **Hypothesis:** one sentence: "We think [pain] costs them roughly [$] a year, and [solution] fixes it."
