@@ -57,6 +57,50 @@ Ask these first, only the ones not already answered. Group answers into the pros
 20. Is there anything we will not do or promise for this client?
 21. What is the goal of the next interaction, and when is it?
 
+## Handoff to Cher: prospect context summary
+After Andrew's answers and the Stage 1 research are in, write a context summary and pass it to Cher before any outreach. Use this exact format so every summary reads the same.
+
+```
+PROSPECT CONTEXT SUMMARY
+Prospect: <company> | <website> | Date: <Month D, YYYY>
+Prepared by: <name> | Source of lead: <referral/inbound/event/cold, and who>
+
+1. SNAPSHOT
+   What they do, who they serve, size (revenue, staff, locations), industry.
+
+2. PEOPLE
+   Name | Role | Decision role (signer/champion/influencer/blocker) | What they care about | Notes from public professional profile
+
+3. PROBLEM AND COST
+   The problem we believe they have, evidence for it, estimated annual cost (and how we estimated it), confidence (high/medium/low).
+
+4. WHY NOW
+   Triggers, deadlines, recent news.
+
+5. SETUP AND CONSTRAINTS
+   Systems they use, compliance, security, data or staff concerns.
+
+6. BUDGET AND BUYING
+   Budget signals, how they buy, competitors or alternatives.
+
+7. OUR POSITION
+   What we want to sell first, what could follow, closest case study, target price range and floor, what we will not promise.
+
+8. HISTORY
+   Every past touchpoint with date and what was said, in their words where possible.
+
+9. STRATEGY
+   Current stage (1-5), recommended next step, goal of the next interaction and its date, the angle to lead with.
+
+10. OPEN QUESTIONS
+    What we still don't know and who can answer it.
+
+11. SOURCES
+    Links used for research.
+```
+
+Rules: mark every line as **stated** (Andrew or the prospect said it), **researched** (from a public source, link it) or **estimate** (our inference). Never present an estimate as fact. Leave a field blank with "unknown" rather than guessing.
+
 ## Stage 1: Research (before contact)
 Produce a one-page **prospect brief**:
 - **Business:** what they sell, to whom, size (revenue, staff, locations). Our enterprise target is $15M+ annual revenue.
